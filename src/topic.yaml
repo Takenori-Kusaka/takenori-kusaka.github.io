@@ -10,11 +10,10 @@
 # （ログインして取り直す／ブラウザで開いてコピー＆貼り付け／見える範囲で進める）。
 # 事前に取得結果を見たいとき: python src/article_extractor.py <URL>
 # 途中で失敗しても再実行すれば続きから進みます。最初からやり直すとき: python src/run.py --no-cache
-date: 2026-11-15
+date: 2026-12-06
 topics:
-  - https://piyolog.hatenadiary.jp/entry/2026/11/13/114230
-  - https://claude.com/ja/resources/articles/sheets-whiteboards-data
-  - https://openai.com/ja-JP/index/introducing-chatgpt-wallet/
-  - https://gihyo.jp/article/2026/11/a2ui-1.0
-  - https://www.gizmodo.jp/article/2611-gemini-4-carbon-release/
-  - https://www.nikkei.com/article/DGXZQOUC104KT0Q6A111C2000000/?n_cid=SNSTWB&n_tw=1794298514
+  # 今日のトピックURLを記載してください（例: - https://example.com/news）
+  # - https://...
+  - https://dev.classmethod.jp/articles/aws-ai-factories-claude-openai-on-premises/
+  - https://dev.classmethod.jp/articles/amazon-ergo-awsreinvent/
+  - https://dev.classmethod.jp/articles/amazon-ec2-at-the-edge/
