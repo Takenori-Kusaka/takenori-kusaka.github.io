@@ -14,6 +14,10 @@ class EnvironmentManager:
         """環境変数の読み込みと検証"""
         logger.info("環境変数の読み込みを開始")
         load_dotenv()
+        if not os.getenv("ANTHROPIC_API_KEY"):
+            env_in_src = os.path.join(os.path.dirname(__file__), ".env")
+            if os.path.exists(env_in_src):
+                load_dotenv(env_in_src)
         
         self.anthropic_api_key = os.getenv("ANTHROPIC_API_KEY")
 
