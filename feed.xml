@@ -21,6 +21,7 @@
     <itunes:image href="{{ site.url }}/images/icon.jpg" />
     <itunes:category text="Technology"/>
     <itunes:explicit>no</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
     {% for post in site.posts %}
       <item>
         <title>{{ post.title | xml_escape }}</title>
